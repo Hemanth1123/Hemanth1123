@@ -8,9 +8,39 @@
 
 ## About me
 
-I build software that helps people work with data. My capstone, **InsightRAG**, started with a question I kept coming back to. When an AI gives you a number, how do you know it answered the question you asked?
+<div align="center">
 
-I’m exploring ways to show the calculation behind an answer, from the columns selected to the way rows are grouped. I’m looking for entry-level software engineering and AI/ML roles.
+<img src="./about-me.gif" width="100%" alt="About Me"/>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=AI+%26+Machine+Learning+Enthusiast;Python+Developer;Generative+AI+Explorer;Problem+Solver;Future+Software+Engineer;Always+Learning+Something+New" />
+
+</div>
+
+---
+
+### ⚡ A Little More About Me
+
+🎓 Final-year engineering student | Class of 2027
+
+🧠 Fascinated by Artificial Intelligence and Machine Learning
+
+🚀 Exploring Generative AI, LLMs and Intelligent Systems
+
+💡 Passionate about turning ideas into practical solutions
+
+🌱 Continuously improving my programming and analytical skills
+
+🤝 Open to collaborations, internships and full-time opportunities
+
+🎯 Aspiring Software Engineer and AI Developer
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7928CA,100:000000&height=120&section=footer&text=Stay%20Curious.%20Keep%20Evolving.&fontSize=24&fontColor=FFFFFF&animation=twinkling"/>
+
+</div>
 
 ## Thanos vs. the Avengers
 
