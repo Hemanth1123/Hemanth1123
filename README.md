@@ -26,7 +26,20 @@ I’m exploring machine learning, deep learning and retrieval-augmented generati
 
 ---
 
-## 🛡️ Featured projects · Avengers mission files
+## Avengers archive · All repositories
+
+<a href="https://github.com/Hemanth1123/INSIGHTRAG-DHS"><img width="49%" src="./assets/realms/01.svg" alt="InsightRAG DHS — Data analytics" /></a> <a href="https://github.com/Hemanth1123/off-pay"><img width="49%" src="./assets/realms/02.svg" alt="PayBridge — Offline payments" /></a>
+<a href="https://github.com/Hemanth1123/Talk2Hire"><img width="49%" src="./assets/realms/03.svg" alt="Talk2Hire — Interview practice" /></a> <a href="https://github.com/Hemanth1123/Auction-Empire"><img width="49%" src="./assets/realms/04.svg" alt="Auction Empire — Unity prototype" /></a>
+<a href="https://github.com/Hemanth1123/Autonomous-AI-Research-Assistant"><img width="49%" src="./assets/realms/05.svg" alt="AI Research Assistant — Research tools" /></a> <a href="https://github.com/Hemanth1123/InsightRag"><img width="49%" src="./assets/realms/06.svg" alt="InsightRAG — Research capstone" /></a>
+<a href="https://github.com/Hemanth1123/JAVA-TRAINING"><img width="49%" src="./assets/realms/07.svg" alt="Java Training — Code practice" /></a> <a href="https://github.com/Hemanth1123/project-ICL"><img width="49%" src="./assets/realms/08.svg" alt="Project ICL — Project repository" /></a>
+<a href="https://github.com/Hemanth1123/E_NEXUS_-WORKSHOP"><img width="49%" src="./assets/realms/09.svg" alt="E-Nexus — Workshop" /></a> <a href="https://github.com/Hemanth1123/github-workshop-assessment"><img width="49%" src="./assets/realms/10.svg" alt="GitHub Workshop — GitHub assessment" /></a>
+<a href="https://github.com/Hemanth1123/workshop-assessment"><img width="49%" src="./assets/realms/11.svg" alt="Workshop Assessment — Workshop" /></a> <a href="https://github.com/Hemanth1123/Hemanth1123"><img width="49%" src="./assets/realms/12.svg" alt="Hemanth1123 — Profile source" /></a>
+
+[Browse the live repository list →](https://github.com/Hemanth1123?tab=repositories)
+
+<details>
+<summary>Featured projects and technical details</summary>
+
 
 ### [InsightRAG — AI-Powered Data Analytics](https://github.com/Hemanth1123/INSIGHTRAG-DHS)
 
@@ -63,6 +76,8 @@ An early offline 3D auction and business simulation source prototype featuring v
 [Explore my Java programming practice](https://github.com/Hemanth1123/JAVA-TRAINING) · [View all repositories](https://github.com/Hemanth1123?tab=repositories)
 
 ---
+
+</details>
 
 ## ⚒️ Technical skills · Asgard’s forge
 
